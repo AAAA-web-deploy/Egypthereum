@@ -3,9 +3,9 @@ window.EGYPTHEREUM = {
   supply: '1B',
   tax: '0%',
   lp: '🔥 Burn Planned',
-  ownership: 'Not Renounced',
+  ownership: 'Renounce Planned',
   dex: 'Uniswap V4',
   contractAddress: '',
-  x: '',
+  x: 'https://x.com/Egypthereum',
   telegram: ''
 };
