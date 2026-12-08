@@ -10,6 +10,6 @@ Whenever the Egypthereum website codebase is updated in this project, publish th
 1. Commit the relevant files (never `.env` or secrets).
 2. Push to `origin` `main` at `https://github.com/AAAA-web-deploy/Egypthereum.git`.
 3. GitHub Actions deploys Pages automatically from `main`. Do not skip the push.
-4. After the push, confirm the workflow and report the live URL: `https://aaaa-web-deploy.github.io/Egypthereum/`
+4. After the push, confirm the workflow and report the live URL: `https://egypthereum.site/`
 
 Use `C:\Users\Administrator\AppData\Local\Programs\gh\gh.exe` if `gh` is not on PATH. Keep the active GitHub account as `AAAA-web-deploy`.

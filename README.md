@@ -2,6 +2,8 @@
 
 A self-contained responsive static landing page based on the supplied banner, logo and website design reference. No packages, build process, external scripts, external fonts, or wallet connection required.
 
+Live site: https://egypthereum.site/
+
 ## Run locally
 Open `index.html` in your browser, or serve this directory with `python -m http.server 8000` and open `http://localhost:8000`. To deploy, upload the contents of this folder (including `assets/`) to any static website host.
 
