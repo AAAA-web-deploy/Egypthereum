@@ -1,15 +1,16 @@
 ---
-description: After website updates, commit, push to GitHub, and republish GitHub Pages
+description: After website updates, commit, push, and confirm the live site immediately
 alwaysApply: true
 ---
 
-# Deploy updates to GitHub Pages
+# Deploy updates to the live site immediately
 
-Whenever the Egypthereum website codebase is updated in this project, publish the change to the live site without waiting to be asked.
+Whenever this website changes, publish it right away. Do not wait to be asked, and do not leave the live site on a stale cache.
 
 1. Commit the relevant files (never `.env` or secrets).
 2. Push to `origin` `main` at `https://github.com/AAAA-web-deploy/Egypthereum.git`.
-3. GitHub Actions deploys Pages automatically from `main`. Do not skip the push.
-4. After the push, confirm the workflow and report the live URL: `https://egypthereum.site/`
+3. Wait until the **Deploy GitHub Pages** workflow succeeds.
+4. Confirm the live site, not just the repo: fetch `https://egypthereum.site/version.json?t=<now>` and `https://egypthereum.site/config.js?v=<sha>` (or a hard-reloaded browser tab) and check the new content is actually there.
+5. Report `https://egypthereum.site/` only after that live check passes.
 
 Use `C:\Users\Administrator\AppData\Local\Programs\gh\gh.exe` if `gh` is not on PATH. Keep the active GitHub account as `AAAA-web-deploy`.

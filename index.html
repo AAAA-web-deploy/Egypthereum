@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
   <meta name="theme-color" content="#080910">
   <meta name="description" content="Egypthereum — ancient mythology meets Ethereum. An independent memecoin launching soon on Ethereum.">
   <meta property="og:title" content="Egypthereum ($ETH) — Launching Soon">
@@ -10,9 +12,25 @@
   <meta property="og:url" content="https://egypthereum.site/">
   <meta property="og:image" content="https://egypthereum.site/assets/banner.webp">
   <link rel="canonical" href="https://egypthereum.site/">
-  <link rel="icon" href="assets/logo.webp" type="image/webp">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/logo.webp?v=__BUILD_ID__" type="image/webp">
+  <link rel="stylesheet" href="styles.css?v=__BUILD_ID__">
   <title>Egypthereum | Ancient Mythology Meets Ethereum</title>
+  <script>
+    window.EGYPTHEREUM_BUILD = '__BUILD_ID__';
+    (function () {
+      var build = window.EGYPTHEREUM_BUILD;
+      fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.json(); })
+        .then(function (v) {
+          if (!v || !v.sha || v.sha === build) return;
+          var url = new URL(location.href);
+          if (url.searchParams.get('v') === v.sha) return;
+          url.searchParams.set('v', v.sha);
+          location.replace(url.toString());
+        })
+        .catch(function () {});
+    })();
+  </script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -53,5 +71,5 @@
 </main>
 <footer><span>© <span id="year">2026</span> Egypthereum</span><span>Independent memecoin · Not affiliated with Ethereum or Vitalik Buterin.</span><a href="https://x.com/VitalikButerin/status/2130257920034283642" target="_blank" rel="noopener noreferrer">Narrative reference ↗</a></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="config.js"></script><script src="script.js"></script>
+<script src="config.js?v=__BUILD_ID__"></script><script src="script.js?v=__BUILD_ID__"></script>
 </body></html>

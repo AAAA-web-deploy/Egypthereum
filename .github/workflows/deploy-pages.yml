@@ -26,6 +26,8 @@ jobs:
           mkdir -p _site
           cp index.html styles.css script.js config.js README.md .nojekyll CNAME _site/
           cp -r assets _site/assets
+          printf '{"sha":"%s"}\n' "${GITHUB_SHA}" > _site/version.json
+          sed -i "s/__BUILD_ID__/${GITHUB_SHA}/g" _site/index.html
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
